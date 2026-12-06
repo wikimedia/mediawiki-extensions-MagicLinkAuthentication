@@ -21,17 +21,17 @@
 
 namespace MediaWiki\Extension\MagicLinkAuthentication;
 
-use Config;
 use MailAddress;
 use MediaWiki\Auth\AuthManager;
+use MediaWiki\Config\Config;
 use MediaWiki\Extension\PluggableAuth\PluggableAuth;
 use MediaWiki\Extension\PluggableAuth\PluggableAuthLogin;
 use MediaWiki\Mail\Emailer;
+use MediaWiki\Message\Message;
+use MediaWiki\SpecialPage\SpecialPage;
 use MediaWiki\Title\Title;
 use MediaWiki\User\UserIdentity;
 use MediaWiki\User\UserIdentityLookup;
-use Message;
-use SpecialPage;
 
 class MagicLinkAuthentication extends PluggableAuth {
 

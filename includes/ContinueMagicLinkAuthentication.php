@@ -21,7 +21,7 @@
 
 namespace MediaWiki\Extension\MagicLinkAuthentication;
 
-use UnlistedSpecialPage;
+use MediaWiki\SpecialPage\UnlistedSpecialPage;
 
 class ContinueMagicLinkAuthentication extends UnlistedSpecialPage {
 

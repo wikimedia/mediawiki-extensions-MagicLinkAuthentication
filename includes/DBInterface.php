@@ -178,7 +178,7 @@ class DBInterface {
 	 * @return void
 	 */
 	public function restInPeace() {
-		$this->loadBalancerFactory->commitPrimaryChanges();
+		$this->loadBalancerFactory->commitPrimaryChanges( __METHOD__ );
 		$this->loadBalancerFactory->shutdown( ILBFactory::SHUTDOWN_NO_CHRONPROT );
 	}
 }
